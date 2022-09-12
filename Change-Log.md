@@ -1,1 +1,0 @@
-Change log of JHenTai
