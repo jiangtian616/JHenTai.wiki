@@ -22,29 +22,29 @@ A3：If you used password to log in, try log out first and use cookie to log in.
 
 ### Q4：How to import&export data?
 
-A4：配置文件都存储在安装目录下的，根据不同平台，复制配置文件后直接丢到相应的应用目录下就行。
-![image](https://user-images.githubusercontent.com/43414462/212448636-6ff8d868-aac4-4ce3-82db-6348ad079a2b.png)
+A4：All configuration files have been exposed in app installation directory already, you can copy all these files from one device to another directly.
+![image](https://user-images.githubusercontent.com/43414462/212449724-7c91b89f-56e5-44da-8b38-c01892dbc6cd.png)
 
 <br/><br/>
 
-### Q5：如何恢复我的下载记录？
+### Q5：How to restore my download tasks？
 
-A5：确保你的画廊文件夹在对应的下载路径中，每个画廊文件夹里会有一个`.metadata`文件储存着下载元信息。点击`设置`-`下载`-`恢复下载记录`中即可恢复。
-
-<br/><br/>
-
-### Q6：为什么Windows上鼠标滚动速度这么慢？
-
-A6：`设置`-`鼠标滚轮`中调大速度
+A5：`Setting`-`Download`-`Restore Download tasks`
 
 <br/><br/>
 
-### Q7：详情页中的下载和归档有什么不同？
+### Q6：How to increace my mouse wheel speed on Windows?
 
-A7：下载是一张一张爬图，如果你又选择了原图下载的话，图片配额会快速流失导致509，但下载过程中可以边下边看。归档是E站自己的功能，花费GP或Credit直接下载整个压缩包，不耗费图片配额，但需要等到下载完成后才能观看，推荐优先使用这种方式。
+A6：`Setting`-`MouseWheel`
 
 <br/><br/>
 
-### Q8：提示超出图片配额限制（509）是什么意思？
+### Q7：What's the difference between `Download` and `Archive` in detail page?
 
-A8：你涩图看太多了，`设置`-`EH`里查看你的配额是否到上限了。如果你是非捐赠用户，配额直接和IP挂钩，所以节点使用人数多的话可能很快就会509。
+A7：`Download` means download image by image, cost your image quota and may lead to 509，but you can browse your image while downloading. `Archive` means download the whole gallery archive with GP or Credit, you need to wait until it completed, you should consider this way first.
+
+<br/><br/>
+
+### Q8：What is `exceedImageLimits`(509)?
+
+A8：You browsed too many images, check it in `Setting`-`EH`.
