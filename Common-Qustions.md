@@ -45,6 +45,6 @@ A7：`Download` means download image by image, cost your image quota and may lea
 
 <br/><br/>
 
-### Q8：What is `exceedImageLimits`(509)?
+### Q8：What is `Exceed Image Limits`(509)?
 
 A8：You browsed too many images, check it in `Setting`-`EH`.
