@@ -1,3 +1,4 @@
+### 0. 本功能只支持Windows、MacOS、Linux
 ### 1. 下载模型
 - 在对应的设置页面中，点击`从Github下载模型`，会自动开始在应用目录中下载[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)的相关可执行文件。下载完成后，`模型文件夹路径`会自动设置。
 - 若自动下载的速度过慢，可在[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)手动下载后，指定对应的下载路径。
