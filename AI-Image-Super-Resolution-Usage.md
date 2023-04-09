@@ -1,4 +1,4 @@
-### 0. This feature is only availble in Windows、MacOS、Linux
+### 0. This feature is only available in Windows、MacOS、Linux
 ### 1. Download model
 - In setting page, click `Download model from Github`, it will automatically start downloading the executable file about [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN). When completed, the `Model Directory Path` will be automatically set to donload folder.
 - If the automatic download is too slow, you can download [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) manually and then set `Model Directory Path`.
