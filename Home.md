@@ -2,5 +2,9 @@
 2. [AI图片放大使用方法](https://github.com/jiangtian616/JHenTai/wiki/AI%E5%9B%BE%E7%89%87%E6%94%BE%E5%A4%A7%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95) 
 ----------------
 
-1. [Common Questions](https://github.com/jiangtian616/JHenTai/wiki/Common-Qustions)
-2. [AI Image Super Resolution Usage](https://github.com/jiangtian616/JHenTai/wiki/AI-Image-Super-Resolution-Usage) 
+1. [Common Questions](https://github.com/jiangtian616/JHenTai/wiki/Common-Questions)
+2. [AI Image Super Resolution Usage](https://github.com/jiangtian616/JHenTai/wiki/AI-Image-Super-Resolution-Usage)
+----------------
+
+1. [자주 하는 질문](https://github.com/jiangtian616/JHenTai/wiki/자주-묻는-질문)
+2. [AI 초고화질 이미지 사용 방법](https://github.com/jiangtian616/JHenTai/wiki/AI-초고화질-이미지-사용-방법)
