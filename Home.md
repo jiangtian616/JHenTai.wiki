@@ -6,5 +6,5 @@
 2. [AI Image Super Resolution Usage](https://github.com/jiangtian616/JHenTai/wiki/AI-Image-Super-Resolution-Usage)
 ----------------
 
-1. [자주 하는 질문](https://github.com/jiangtian616/JHenTai/wiki/자주-묻는-질문)
+1. [자주 하는 질문](https://github.com/jiangtian616/JHenTai/wiki/자주-하는-질문)
 2. [AI 초고화질 이미지 사용 방법](https://github.com/jiangtian616/JHenTai/wiki/AI-초고화질-이미지-사용-방법)
