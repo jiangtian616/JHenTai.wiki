@@ -33,7 +33,7 @@ All configuration files have been exposed in app installation directory already,
 
 <br/><br/>
 
-### Q6：How to increace my mouse wheel speed on Windows?
+### Q6：How to increase my mouse wheel speed on Windows?
 
 `Setting`-`MouseWheel`
 
