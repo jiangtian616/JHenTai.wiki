@@ -20,31 +20,37 @@ If you used password to log in, try log out first and use cookie to log in.
 
 <br/><br/>
 
-### Q4：How to import&export data?
+### Q4: Load gallery cover or thumbnails failed.
+
+Check your network.
+
+<br/><br/>
+
+### Q5：How to import&export data?
 
 All configuration files have been exposed in app installation directory already, you can copy all these files from one device to another directly.
 ![image](https://user-images.githubusercontent.com/43414462/212449724-7c91b89f-56e5-44da-8b38-c01892dbc6cd.png)
 
 <br/><br/>
 
-### Q5：How to restore my download tasks？
+### Q6：How to restore my download tasks？
 
 `Setting`-`Download`-`Restore Download tasks`
 
 <br/><br/>
 
-### Q6：How to increase my mouse wheel speed on Windows?
+### Q7：How to increase my mouse wheel speed on Windows?
 
 `Setting`-`MouseWheel`
 
 <br/><br/>
 
-### Q7：What's the difference between `Download` and `Archive` in detail page?
+### Q8：What's the difference between `Download` and `Archive` in detail page?
 
 `Download` means download image by image, cost your image quota and may lead to 509，but you can browse your image while downloading. `Archive` means download the whole gallery archive with GP or Credit, you need to wait until it completed, you should consider this way first.
 
 <br/><br/>
 
-### Q8：What is `Exceed Image Limits`(509)?
+### Q9：What is `Exceed Image Limits`(509)?
 
 You browsed too many images, check it in `Setting`-`EH`.
