@@ -1,7 +1,7 @@
 ### Q1：Why are there no gallery tags in my gallery list, It's so empty.
 ![image](https://user-images.githubusercontent.com/43414462/212447845-83a63a5f-4da4-4027-aa9e-c20f746b6b0c.png)
 
-Change your list style in E-Hentai official site. Some style won't show tags.
+Change your list style in E-Hentai official site. Tags are not shown in some styles.
 ![image](https://user-images.githubusercontent.com/43414462/212447897-5a53b54d-d38f-4d41-aa3a-5ac0b6a4903d.png)
 
 <br/><br/>
