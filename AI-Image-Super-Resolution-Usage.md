@@ -1,7 +1,7 @@
 ### 0. This feature is only available in Windows、MacOS、Linux and will take your GPU into work
 ### 1. Download model
 - In setting page, choose one model you want, then click download button, it will automatically start downloading the executable file with [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) or [Real-CUGAN](https://github.com/nihui/realcugan-ncnn-vulkan). When completed, the `Model Directory Path` will be automatically set to donload folder.
-- If the automatic download is too slow, you can download [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) manually and then set `Model Directory Path`.
+- If the automatic download is too slow, you can download manually and then set `Model Directory Path`.
 - You must re-download if you want to switch to another model.
 ### 2. Image Super resolve
 - Select a gallery or archive that has been downloaded, long press and select `Image Super resolution` and it will automatically start processing.
