@@ -16,7 +16,7 @@ PS：I really don't recommend using extra profile. Other apps like FEhViewer or 
 
 ### Q3：Sad panda, no data.
 
-If you used password to log in, try log out first and use cookie to log in.
+If you used password to log in, try log out first and re-log in.
 
 <br/><br/>
 
