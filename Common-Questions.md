@@ -16,7 +16,9 @@ PS：I really don't recommend using extra profile. Other apps like FEhViewer or 
 
 ### Q3：Sad panda, no data.
 
-If you used password to log in, try log out first and re-log in.
+Log out and use web login with clean IP, and make sure your cookies contain igneous, password login is invalid because you always need input captcha now.
+
+Or copy your cookie from other app or browser, make sure your cookies contain igneous too.
 
 <br/><br/>
 
