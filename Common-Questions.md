@@ -1,3 +1,38 @@
+## Network
+
+### Q: Why does the gallery list keep failing to load? It shows "Connect Timeout" or "Receiving Data Timeout."
+
+Try changing proxy and other network conditions. If your network is indeed slow, you can try increasing the timeout settings in the network settings.
+<br/><br/>
+
+### Q: Why does the gallery list keep failing to load? It shows a long string of English error messages. 
+Try changing proxy and other network conditions. If you're not good at English, please use picture translation. These are all access restriction reasons directly given by the EHentai. Search for solutions on the official Wiki.
+<br/><br/>
+
+### Q: Why do gallery covers and thumbnails keep failing to load? The log shows "Bad state: Failed to load xxx." 
+Try changing proxy and other network conditions. Alternatively, you can directly visit the image links in the log to see if they load successfully in the browser.
+<br/><br/>
+
+### Q: Why does online reading or downloading keep getting stuck on the parsing page or parsing URL status? 
+- Try changing proxy and other network conditions. 
+- If you are accessing EX site, accessing too quickly may cause all requests to be stuck in a short time.Try reducing the number of preloaded images and slowing down browsing speed.
+- Try only accessing EH site.
+
+
+### Q: Why do some images always get stuck in the loading or downloading state, with the progress remaining at 0? The log shows "Bad state: Failed to load xxx." 
+Try changing proxy and other network conditions, your network cannot access the H@H node where this image is located.
+
+After enabling the switch to record all logs in the advanced settings (requires app restart), you can directly visit the image links in the download log to see if they load successfully in the browser. Most likely, you won't be able to load them in the browser either.
+
+You can also directly visit the official website's page corresponding to the gallery and check if the image links in the source code match those in the log. If they match, there's a high probability that you won't be able to browse this image normally on the official website either.
+
+When JHenTai times out during downloads (timeout duration configured in the download settings), it will re-parse the image links if this situation is detected. During online reading, you can long-press on images in the loading state to trigger a re-parse.
+
+If you still can't resolve to an accessible H@H node, try changing the preferred node selection region in the official website settings.
+![image](https://github.com/jiangtian616/JHenTai/assets/43414462/36294531-2586-4359-9774-526caf733da4)
+<br/><br/>
+
+
 ### Q1：Why are there no gallery tags in my gallery list, It's so empty.
 ![image](https://user-images.githubusercontent.com/43414462/212447845-83a63a5f-4da4-4027-aa9e-c20f746b6b0c.png)
 
