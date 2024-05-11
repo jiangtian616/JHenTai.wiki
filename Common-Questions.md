@@ -2,7 +2,9 @@
 
 ### Q: Why does the gallery list keep failing to load? It shows "Connect Timeout" or "Receiving Data Timeout."
 
-Try changing proxy and other network conditions. If your network is indeed slow, you can try increasing the timeout settings in the network settings.
+- Try changing proxy and other network conditions. 
+- If your network is indeed slow, you can try increasing the timeout settings in the network settings.
+- Try disable domain fronting in network setting.
 <br/><br/>
 
 ### Q: Why does the gallery list keep failing to load? It shows a long string of English error messages. 
