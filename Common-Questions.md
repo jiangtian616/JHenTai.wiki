@@ -1,4 +1,4 @@
-## Network
+# Network
 
 ### Q: Why does the gallery list keep failing to load? It shows "Connect Timeout" or "Receiving Data Timeout."
 
@@ -17,7 +17,7 @@ Try changing proxy and other network conditions. Alternatively, you can directly
 - Try changing proxy and other network conditions. 
 - If you are accessing EX site, accessing too quickly may cause all requests to be stuck in a short time.Try reducing the number of preloaded images and slowing down browsing speed.
 - Try only accessing EH site.
-
+<br/><br/>
 
 ### Q: Why do some images always get stuck in the loading or downloading state, with the progress remaining at 0? The log shows "Bad state: Failed to load xxx." 
 Try changing proxy and other network conditions, your network cannot access the H@H node where this image is located.
@@ -52,7 +52,10 @@ If it still doesn't work, please don't ask questions in the group chat. Please u
 You browsed too many images, check it in `Setting`-`EH`.
 <br/><br/>
 
-### Q1：Why are there no gallery tags in my gallery list, It's so empty.
+
+# Settings
+
+### Q：Why are there no gallery tags in my gallery list, It's so empty.
 ![image](https://user-images.githubusercontent.com/43414462/212447845-83a63a5f-4da4-4027-aa9e-c20f746b6b0c.png)
 
 Change your list style in E-Hentai official site. Tags are not shown in some styles.
@@ -60,48 +63,55 @@ Change your list style in E-Hentai official site. Tags are not shown in some sty
 
 <br/><br/>
 
-### Q2：I don't want to change my list style on web, I want to keep different style for web and JHenTai.
+### Q：I don't want to change my list style on web, I want to keep different style for web and JHenTai.
 
-Use different profile for web and JHenTai([User Setting](https://e-hentai.org/uconfig.php))。Check `Use Separate Profile` in `Setting`-`EH`里 will create a new profile automatically and prefer using it.
-
-PS：I really don't recommend using extra profile. Other apps like FEhViewer or EHPanda will create new profile by default, but you can have at most 2 profiles if you are a normal user.
-
+Use different profiles in web and JHenTai. (For those who don't know what a profile is, please refer to the settings page on the official website.) Choose your profile in  `EH Setting - Profile Setting`.
 <br/><br/>
 
-### Q3：Sad panda, no data.
+### Q：How to increase my mouse wheel speed on Windows?
 
-Log out and use web login with clean IP, and make sure your cookies contain igneous, password login is invalid because you always need input captcha now.
-
-Or copy your cookie from other app or browser, make sure your cookies contain igneous too.
-
+`Setting`-`MouseWheel`
 <br/><br/>
 
-### Q4: Load gallery cover or thumbnails failed.
+### Q: Why is there no data in the search results or fewer results compared to the website?
 
-Check your network.
+1、On the search page, click on the funnel icon in the top right corner to check your filtering criteria.
+![image](https://github.com/jiangtian616/JHenTai/assets/43414462/bf3e09a0-c906-4694-a674-ec442ac7d659)
 
+2、Go to Settings -> Preferences -> Local Tag Filtering to see if there are any locally blocked tags.
+
+3、Go to Settings -> EH Settings -> My Tags to see if there are any website tag filters.
+
+4、Go to Settings -> EH Settings -> Site Settings to see if you have any filtering settings on the EHenTai itself.
 <br/><br/>
 
-### Q5：How to import&export data?
+
+# Feature
+
+### Q: What is the "Redirect to EH if available"?
+
+Known fact 1: Non-restricted galleries are accessible on both EH and EX. Restricted galleries are only accessible on EX for non-donating users.
+
+Known fact 2: The network connection to the EX is less stable compared to the EH, and it is prone to interruptions when there are many concurrent connections.
+
+Function description: When entering the gallery details page, the system first attempts to load the gallery link from the EH. If it detects that the gallery is restricted and fails to load, it then fallbacks to accessing the gallery link from EX.
+<br/><br/>
+
+### Q：How to import&export data?
 
 All configuration files have been exposed in app installation directory already, you can copy all these files from one device to another directly.
 ![image](https://user-images.githubusercontent.com/43414462/212449724-7c91b89f-56e5-44da-8b38-c01892dbc6cd.png)
 
 <br/><br/>
 
-### Q6：How to restore my download tasks？
+### Q：How to restore my download tasks？
 
 `Setting`-`Download`-`Restore Download tasks`
 
 <br/><br/>
 
-### Q7：How to increase my mouse wheel speed on Windows?
 
-`Setting`-`MouseWheel`
-
-<br/><br/>
-
-### Q8：What's the difference between `Download` and `Archive` in detail page?
+### Q：What's the difference between `Download` and `Archive` in detail page?
 
 `Download` means download image by image, cost your image quota and may lead to 509，but you can browse your image while downloading. `Archive` means download the whole gallery archive with GP or Credit, you need to wait until it completed, you should consider this way first.
 
