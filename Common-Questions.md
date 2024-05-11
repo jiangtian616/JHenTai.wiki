@@ -97,6 +97,11 @@ Known fact 2: The network connection to the EX is less stable compared to the EH
 Function description: When entering the gallery details page, the system first attempts to load the gallery link from the EH. If it detects that the gallery is restricted and fails to load, it then fallbacks to accessing the gallery link from EX.
 <br/><br/>
 
+### Q：Why save image failed？
+When reading online,save to pictures(resample) will complete immediately and show "success"，save to pictures(original) need to wait for extra download.
+If you failed to save to pictures(resample), please submit an issue.
+<br/><br/>
+
 ### Q：How to import&export data?
 
 All configuration files have been exposed in app installation directory already, you can copy all these files from one device to another directly.
