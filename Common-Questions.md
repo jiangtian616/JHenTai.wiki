@@ -32,6 +32,25 @@ If you still can't resolve to an accessible H@H node, try changing the preferred
 ![image](https://github.com/jiangtian616/JHenTai/assets/43414462/36294531-2586-4359-9774-526caf733da4)
 <br/><br/>
 
+### Q: Why can't I load the gallery? It says "Sad Panda: No data", while I can browse normally on the website or other apps.
+
+First, make sure your account has permission to access the EX site. If you're unsure what EX site permissions are, please Google it.
+
+If you logged in using your username and password, it's likely that your IP address was restricted at the time of login, preventing you from automatically obtaining the correct Cookie. Check in the settings if the cookie named "igneous" is normal. If it's empty or not a normal random string value, log out and log in again using a European or American IP.
+
+If you logged in using your username and password, the cookie may have expired. Try logging in again.
+
+If it still doesn't work, copy the normal cookies from other apps or websites, log out, and log in again using those cookies.
+
+If it still doesn't work, try changing proxy nodes or adjusting network conditions until it works properly.
+
+If it still doesn't work, please don't ask questions in the group chat. Please use other apps.
+<br/><br/>
+
+### Q：What is `Exceed Image Limits`(509)?
+
+You browsed too many images, check it in `Setting`-`EH`.
+<br/><br/>
 
 ### Q1：Why are there no gallery tags in my gallery list, It's so empty.
 ![image](https://user-images.githubusercontent.com/43414462/212447845-83a63a5f-4da4-4027-aa9e-c20f746b6b0c.png)
@@ -87,7 +106,3 @@ All configuration files have been exposed in app installation directory already,
 `Download` means download image by image, cost your image quota and may lead to 509，but you can browse your image while downloading. `Archive` means download the whole gallery archive with GP or Credit, you need to wait until it completed, you should consider this way first.
 
 <br/><br/>
-
-### Q9：What is `Exceed Image Limits`(509)?
-
-You browsed too many images, check it in `Setting`-`EH`.
