@@ -98,7 +98,7 @@ Function description: When entering the gallery details page, the system first a
 <br/><br/>
 
 ### Q：Why save image failed？
-When reading online,save to pictures(resample) will complete immediately and show "success"，save to pictures(original) need to wait for extra download.
+When reading online, save to pictures(resample) will complete immediately and show "success", save to pictures(original) need to wait for extra download.
 If you failed to save to pictures(resample), please submit an issue.
 <br/><br/>
 
