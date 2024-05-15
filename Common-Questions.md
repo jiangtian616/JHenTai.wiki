@@ -87,6 +87,11 @@ Use different profiles in web and JHenTai. (For those who don't know what a prof
 4、Go to Settings -> EH Settings -> Site Settings to see if you have any filtering settings on the EHenTai itself.
 <br/><br/>
 
+### Why does the gallery still display even after setting local tag filters?
+1、Check list layout selection. Make sure that you have selected a list layout that is capable of displaying tags. Only certain layouts will show tags, so it's important to choose one that meets this requirement.
+
+2、If you have chosen the Compact layout, be aware that there is a limit to the number of tags that can be displayed for each gallery on E-Hentai. If the filter tag you have set happens to exceed the display limit, then the gallery will not be filtered out. It is recommended to try using another layout that is able to display all the tags to ensure proper filtering.
+<br/><br/>
 
 # Feature
 
