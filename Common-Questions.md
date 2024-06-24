@@ -128,3 +128,8 @@ All configuration files have been exposed in app installation directory already,
 `Download` means download image by image, cost your image quota and may lead to 509，but you can browse your image while downloading. `Archive` means download the whole gallery archive with GP or Credit, you need to wait until it completed, you should consider this way first.
 
 <br/><br/>
+
+
+### Q: Why does the gallery time seem incorrect after searching by date?
+
+E-hentai only supports searching galleries by UTC time, but the app displays the time according to the system's time zone, so there is a discrepancy in the displayed time.
