@@ -12,7 +12,7 @@ Try changing proxy and other network conditions. If you're not good at English, 
 <br/><br/>
 
 ### Q: Why do gallery covers and thumbnails keep failing to load? The log shows "Bad state: Failed to load xxx." 
-Try changing proxy and other network conditions. Alternatively, you can directly visit the image links in the log to see if they load successfully in the browser.
+Try changing proxy and other network settings. Alternatively, you can directly visit the image links in the log to see if they load successfully in the browser.
 <br/><br/>
 
 ### Q: Why does online reading or downloading keep getting stuck on the parsing page or parsing URL status? 
