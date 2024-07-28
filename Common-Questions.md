@@ -111,10 +111,8 @@ If you failed to save to pictures(resample), please submit an issue.
 
 ### Q：How to import&export data?
 
-All configuration files have been exposed in app installation directory already, you can copy all these files from one device to another directly.
-![image](https://user-images.githubusercontent.com/43414462/212449724-7c91b89f-56e5-44da-8b38-c01892dbc6cd.png)
+`Advanced Setting`-`Export Data`
 
-<br/><br/>
 
 ### Q：How to restore my download tasks？
 
