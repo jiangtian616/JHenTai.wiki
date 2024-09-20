@@ -135,3 +135,4 @@ E-hentai only supports searching galleries by UTC time, but the app displays the
 
 ### Q: How to add download group?
 
+Directly enter a new group name when downloading, or enter a new group name when changing the gallery group.
