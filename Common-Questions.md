@@ -131,3 +131,7 @@ If you failed to save to pictures(resample), please submit an issue.
 ### Q: Why does the gallery time seem incorrect after searching by date?
 
 E-hentai only supports searching galleries by UTC time, but the app displays the time according to the system's time zone, so there is a discrepancy in the displayed time.
+<br/><br/>
+
+### Q: How to add download group?
+
