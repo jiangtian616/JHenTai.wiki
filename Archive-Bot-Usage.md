@@ -11,7 +11,9 @@ The Archive Bot is maintained by independent enthusiasts, providing free E-Henta
 2. Enter the API key you obtained from the Archive Bot. After entering, it will automatically fetch the current GP balance for your API key. If the balance displays successfully, it indicates that the server is functioning normally and your API key is valid.
 ![image](https://github.com/user-attachments/assets/5904e37a-de9d-43e8-8a3c-589947415304)
 
-3. On any gallery page, click the archive button and select the 🤖 icon at the end to start using the Archive Bot for downloading.
+3. If your connection to the archive server is unstable, you can try enabling the proxy option to route archive parsing requests through the JHenTai server.
+
+4. On any gallery page, click the archive button and select the 🤖 icon at the end to start using the Archive Bot for downloading.
 ![image](https://github.com/user-attachments/assets/d2ff9064-6d85-488e-abd8-9a438f1d8023)
 
-4. Galleries downloaded using the Archive Bot will display an additional 🤖 icon in the download list. You can long press on a gallery to modify the parsing source for galleries that haven't finished downloading yet.
+5. Galleries downloaded using the Archive Bot will display an additional 🤖 icon in the download list. You can long press on a gallery to modify the parsing source for galleries that haven't finished downloading yet.
