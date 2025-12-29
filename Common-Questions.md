@@ -2,7 +2,7 @@
 
 ### Q: Account/password login, Cookie login, etc., result in a 403 error
 
-The E-site forum has enabled Cloudflare Shield, and it is temporarily impossible to log in via account/password or Cookie. Please use web login instead.
+The EHenTai forum has enabled Cloudflare shield, and it is temporarily impossible to log in via account/password or Cookie. Please use web login instead.
 
 ### Q: Why does the gallery list keep failing to load? It shows "Connect Timeout" or "Receiving Data Timeout."
 
