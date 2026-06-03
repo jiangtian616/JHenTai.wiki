@@ -10,7 +10,7 @@ Archive bots are maintained by independent enthusiasts and provide users with fr
 
 | Protocol      | Channel                 | Bot                            | API Address                       | Notes                                               |
 |---------------|-------------------------|--------------------------------|-----------------------------------|-----------------------------------------------------|
-| ArchiveAtHome | https://t.me/a_eh_arbot | https://t.me/ArchiveAtHome_bot | https://api.archive-at-home.org   | Always refer to the channel or bot for the latest API address |
+| ArchiveAtHome | https://t.me/a_eh_arbot | https://t.me/ArchiveAtHome_bot | https://api.archive-at-home.org/jhentai   | Always refer to the channel or bot for the latest API address |
 | EH_Ar_bot     | https://t.me/a_eh_arbot | https://t.me/EH_Ar_bot         | https://eh-arc-api.mhdy.icu       | Always refer to the channel or bot for the latest API address |
 | EH_Ar_bot     | https://t.me/NTR_EH     | https://t.me/NTR_EH_Bot        | https://ehbot-api.ntr.you         | Always refer to the channel or bot for the latest API address |
 
