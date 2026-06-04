@@ -1,29 +1,26 @@
 # 0. Background
 
-This tutorial assumes you are already familiar with the basic concept of E-Hentai archives.
+This tutorial assumes you are already familiar with the basic concepts of E-Hentai archiving.
 <br/><br/>
-Archive bots are maintained by independent enthusiasts and provide users with free E-Hentai archive resolution services. After registering with an archive bot using your Telegram account, you can use the obtained API key to resolve the archive link of any gallery for free. JHenTai has the archive bot resolution feature built in.
+The archive bot is maintained by independent enthusiasts who provide users with a free E-Hentai archive parsing service. After registering in the archive Bot via a Telegram account, users can use the obtained apikey to parse galleries at specified links, thereby obtaining archive links for free. JHenTai has the archive Bot parsing feature built in.
 
-# 1. How to Use
+# 1. Usage
 
-1. **Obtain an API key from an archive bot**. Currently, two interface protocols are supported across 3 bots — pick any one, start a conversation with the bot, and retrieve the API address and API key.
+1. **Apply for an apikey from the archive bot**. There are currently 3 archive bots available to choose from; you can use any one of them. Start a conversation with the corresponding bot, link your Telegram account, and use commands like `/myinfo` to get your apikey.
 
-| Protocol      | Channel                 | Bot                            | API Address                       | Notes                                               |
-|---------------|-------------------------|--------------------------------|-----------------------------------|-----------------------------------------------------|
-| ArchiveAtHome | https://t.me/a_eh_arbot | https://t.me/ArchiveAtHome_bot | https://api.archive-at-home.org/jhentai   | Always refer to the channel or bot for the latest API address |
-| EH_Ar_bot     | https://t.me/a_eh_arbot | https://t.me/EH_Ar_bot         | https://eh-arc-api.mhdy.icu       | Always refer to the channel or bot for the latest API address |
-| EH_Ar_bot     | https://t.me/NTR_EH     | https://t.me/NTR_EH_Bot        | https://ehbot-api.ntr.you         | Always refer to the channel or bot for the latest API address |
+| Bot                                                 | API Protocol  | Channel                 | API Endpoint                            |
+|-----------------------------------------------------|---------------|-------------------------|-----------------------------------------|
+| [ArchiveAtHome_bot](https://t.me/ArchiveAtHome_bot) | ArchiveAtHome | https://t.me/a_eh_arbot | https://api.archive-at-home.org/jhentai |
+| [EH_Ar_bot](https://t.me/EH_Ar_bot)                | EH_Ar_bot     | https://t.me/a_eh_arbot | https://eh-arc-api.mhdy.icu             |
+| [NTR_EH_Bot](https://t.me/NTR_EH_Bot)              | EH_Ar_bot     | https://t.me/NTR_EH     | https://ehbot-api.ntr.you               |
 
-2. **Configure the API settings in the app**. Go to `Download Settings` → `Archive Bot Settings`, tap to open the API settings dialog, select the corresponding protocol, then paste the API address and key into JHenTai.
+2. **Configure the API settings in the app**. Go to `Download Settings` - `Archive Bot Settings`, click to open the API settings dialog, and fill in the API protocol, API endpoint, and apikey for the bot you are using. Note that the API endpoint may be updated; always refer to the latest address in the channel or bot.
 
-
-3. **Verify the API**. After saving, the app will automatically fetch the GP balance for the current API key. If the balance is displayed successfully, the server is reachable and the API key is valid.
+3. **Verify API validity**. After filling in the settings, the app will automatically retrieve the current GP balance for your apikey. If the balance is displayed successfully, it means the server is working properly and the apikey is valid.
    ![image](https://github.com/user-attachments/assets/5904e37a-de9d-43e8-8a3c-589947415304)
 
-
-4. **Use the archive bot**. On any gallery page, tap the archive button and select the 🤖 icon to start downloading via the archive bot.
+4. **Use the archive bot**. On any gallery page, click the archive button and select the last 🤖 icon to start downloading via the archive bot.
    ![image](https://github.com/user-attachments/assets/d2ff9064-6d85-488e-abd8-9a438f1d8023)
 
-
-5. **Change the archive resolution source**. Galleries downloaded via the archive bot will show an additional 🤖 icon in the download list. You can long-press a gallery that has not finished downloading to change its resolution source.
+5. **Change the archive parsing source**. Galleries downloaded using the archive bot will display an extra 🤖 icon in the download list. You can long-press a gallery to change the parsing source for galleries that have not yet finished downloading.
 
