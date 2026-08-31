@@ -6,12 +6,11 @@ The archive bot is maintained by independent enthusiasts who provide users with 
 
 # 1. Usage
 
-1. **Apply for an apikey from the archive bot**. There are currently 3 archive bots available to choose from; you can use any one of them. Start a conversation with the corresponding bot, link your Telegram account, and use commands like `/myinfo` to get your apikey.
+1. **Apply for an apikey from the archive bot**. There are currently 2 archive bots available to choose from; you can use any one of them. Start a conversation with the corresponding bot, link your Telegram account, and use commands like `/myinfo` to get your apikey.
 
 | Bot                                                 | API Protocol  | Channel                 | API Endpoint                            |
 |-----------------------------------------------------|---------------|-------------------------|-----------------------------------------|
 | [ArchiveAtHome_bot](https://t.me/ArchiveAtHome_bot) | ArchiveAtHome | https://t.me/a_eh_arbot | https://api.archive-at-home.org/jhentai |
-| [EH_Ar_bot](https://t.me/EH_Ar_bot)                | EH_Ar_bot     | https://t.me/a_eh_arbot | https://eh-arc-api.mhdy.icu             |
 | [NTR_EH_Bot](https://t.me/NTR_EH_Bot)              | EH_Ar_bot     | https://t.me/NTR_EH     | https://ehbot-api.ntr.you               |
 
 2. **Configure the API settings in the app**. Go to `Download Settings` - `Archive Bot Settings`, click to open the API settings dialog, and fill in the API protocol, API endpoint, and apikey for the bot you are using. Note that the API endpoint may be updated; always refer to the latest address in the channel or bot.
